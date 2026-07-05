@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://semahmrad.github.io/lead-radar-oumuni-19c4a4c5/sitemap.xml

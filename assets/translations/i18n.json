@@ -1,0 +1,465 @@
+{
+  "defaultLanguage": "fr",
+  "languages": [
+    "fr",
+    "en",
+    "ar"
+  ],
+  "seo": {
+    "title": "oumuni | Restaurant à Nanterre - 88 Rue Salvador Allende",
+    "description": "Découvrez le restaurant oumuni à Nanterre (92000). Profitez de notre service sur place, vente à emporter et réservations de groupe au 88 Rue Salvador Allende.",
+    "keywords": [
+      "oumuni",
+      "restaurant Nanterre",
+      "restaurant 92000",
+      "vente a emporter Nanterre",
+      "reservation restaurant"
+    ]
+  },
+  "content": {
+    "fr": {
+      "metaTitle": "oumuni | Restaurant à Nanterre - 88 Rue Salvador Allende",
+      "metaDescription": "Découvrez le restaurant oumuni à Nanterre (92000). Profitez de notre service sur place, vente à emporter et réservations de groupe au 88 Rue Salvador Allende.",
+      "nav": {
+        "about": "A propos",
+        "services": "Services",
+        "gallery": "Galerie",
+        "reviews": "Avis",
+        "contact": "Contact"
+      },
+      "hero": {
+        "eyebrow": "Restaurant à Nanterre",
+        "title": "Découvrez l'univers culinaire d'oumuni",
+        "subtitle": "Une cuisine authentique au cœur du 92000",
+        "description": "Bienvenue chez oumuni, votre adresse gourmande située au 88 Rue Salvador Allende. Nous vous accueillons dans un cadre chaleureux pour vous faire partager notre passion de la bonne cuisine.",
+        "primaryCta": "Contacter sur WhatsApp",
+        "secondaryCta": "Voir les services"
+      },
+      "about": {
+        "eyebrow": "A propos",
+        "title": "À propos d'oumuni",
+        "body": "Situé à Nanterre, le restaurant oumuni met un point d'honneur à vous proposer une expérience culinaire de qualité. Notre équipe vous accueille au 88 Rue Salvador Allende avec une approche sérieuse, une présentation soignée et un service attentionné pour faire de chaque repas un moment convivial."
+      },
+      "services": {
+        "eyebrow": "Services",
+        "title": "Nos Services",
+        "intro": "Pour répondre à toutes vos envies, oumuni vous propose plusieurs options adaptées à votre rythme.",
+        "items": [
+          {
+            "title": "Service sur place",
+            "description": "Profitez d'un moment de détente et d'une ambiance chaleureuse au sein de notre salle."
+          },
+          {
+            "title": "Vente à emporter",
+            "description": "Emportez vos plats préférés et savourez la qualité oumuni où que vous soyez."
+          },
+          {
+            "title": "Réservations locales",
+            "description": "Planifiez votre venue en toute simplicité pour vous assurer la meilleure table."
+          },
+          {
+            "title": "Commandes pour groupes",
+            "description": "Un événement à fêter ? Nous préparons vos repas de groupe sur mesure."
+          }
+        ]
+      },
+      "highlights": {
+        "eyebrow": "Points forts",
+        "title": "Pourquoi nous choisir",
+        "items": [
+          {
+            "title": "Présence locale",
+            "description": "Un restaurant idéalement situé au 88 Rue Salvador Allende à Nanterre."
+          },
+          {
+            "title": "Contact direct",
+            "description": "Une équipe à votre écoute pour faciliter vos réservations et vos commandes."
+          },
+          {
+            "title": "Qualité garantie",
+            "description": "Une présentation soignée et des ingrédients sélectionnés avec rigueur."
+          }
+        ]
+      },
+      "gallery": {
+        "eyebrow": "Galerie",
+        "title": "Notre Galerie",
+        "intro": "Découvrez en images l'ambiance et les saveurs de notre établissement.",
+        "captions": [
+          "Notre salle accueillante",
+          "Plats fraîchement préparés",
+          "Ambiance conviviale",
+          "Formules à emporter"
+        ]
+      },
+      "reviews": {
+        "eyebrow": "Reputation",
+        "title": "Avis clients",
+        "summary": "Découvrez les retours de notre clientèle locale sur leur expérience chez oumuni."
+      },
+      "contact": {
+        "eyebrow": "Contact",
+        "title": "Nous contacter",
+        "intro": "Une question ou une demande spécifique ? N'hésitez pas à nous joindre."
+      },
+      "form": {
+        "title": "Formulaire de contact",
+        "intro": "Envoyez-nous un message et nous vous répondrons dans les plus brefs délais."
+      },
+      "faq": {
+        "eyebrow": "FAQ",
+        "title": "Foire aux questions",
+        "items": [
+          {
+            "question": "Où se trouve le restaurant oumuni ?",
+            "answer": "Nous sommes situés au 88 Rue Salvador Allende, 92000 Nanterre."
+          },
+          {
+            "question": "Comment puis-je vous contacter ?",
+            "answer": "Vous pouvez nous rendre visite directement ou utiliser notre formulaire de contact en ligne."
+          },
+          {
+            "question": "Proposez-vous des plats à emporter ?",
+            "answer": "Oui, notre service de vente à emporter vous permet de déguster nos spécialités chez vous."
+          },
+          {
+            "question": "Est-il possible de réserver pour un groupe ?",
+            "answer": "Absolument, nous gérons les commandes et réservations pour les groupes sur demande."
+          }
+        ]
+      },
+      "footer": {
+        "tagline": "oumuni - Votre restaurant de confiance au 88 Rue Salvador Allende, 92000."
+      },
+      "ui": {
+        "navAbout": "A propos",
+        "navServices": "Services",
+        "navGallery": "Galerie",
+        "navReviews": "Avis",
+        "navContact": "Contact",
+        "languageLabel": "Langue",
+        "addressLabel": "Adresse",
+        "phoneLabel": "Telephone",
+        "emailLabel": "Email",
+        "hoursLabel": "Horaires",
+        "ratingLabel": "Note",
+        "openMap": "Ouvrir la carte",
+        "whatsAppLabel": "WhatsApp",
+        "formNameLabel": "Nom",
+        "formPhoneLabel": "Telephone",
+        "formMessageLabel": "Message",
+        "formSubmitLabel": "Envoyer sur WhatsApp",
+        "formNamePlaceholder": "Votre nom",
+        "formPhonePlaceholder": "Votre numero",
+        "formMessagePlaceholder": "Bonjour, je souhaite obtenir plus d informations sur vos services.",
+        "noHours": "Horaires communiques sur demande",
+        "galleryBadge": "Photos",
+        "featureBadge": "Atouts",
+        "reviewBadge": "Confiance",
+        "contactBadge": "Disponible",
+        "faqBadge": "Questions",
+        "viewOnMaps": "Voir sur Google Maps",
+        "viewReviews": "Voir les avis Google",
+        "writeReview": "Laisser un avis",
+        "callNow": "Appeler maintenant",
+        "sendOnWhatsapp": "Demarrer sur WhatsApp"
+      }
+    },
+    "en": {
+      "metaTitle": "oumuni | Restaurant à Nanterre - 88 Rue Salvador Allende",
+      "metaDescription": "Découvrez le restaurant oumuni à Nanterre (92000). Profitez de notre service sur place, vente à emporter et réservations de groupe au 88 Rue Salvador Allende.",
+      "nav": {
+        "about": "About",
+        "services": "Services",
+        "gallery": "Gallery",
+        "reviews": "Reviews",
+        "contact": "Contact"
+      },
+      "hero": {
+        "eyebrow": "Restaurant in Nanterre",
+        "title": "Discover the Culinary World of oumuni",
+        "subtitle": "Authentic cuisine in the heart of 92000",
+        "description": "Welcome to oumuni, your gourmet destination located at 88 Rue Salvador Allende. We welcome you to a warm setting to share our passion for great food.",
+        "primaryCta": "Contact on WhatsApp",
+        "secondaryCta": "View services"
+      },
+      "about": {
+        "eyebrow": "About",
+        "title": "About oumuni",
+        "body": "Located in Nanterre, oumuni restaurant makes it a point of honor to offer you a high-quality culinary experience. Our team welcomes you at 88 Rue Salvador Allende with a professional approach, elegant presentation, and attentive service to make every meal a friendly moment."
+      },
+      "services": {
+        "eyebrow": "Services",
+        "title": "Our Services",
+        "intro": "To satisfy all your cravings, oumuni offers several options adapted to your schedule.",
+        "items": [
+          {
+            "title": "Dine-in Service",
+            "description": "Enjoy a relaxing moment and a warm atmosphere inside our dining room."
+          },
+          {
+            "title": "Takeaway",
+            "description": "Take your favorite dishes with you and savor oumuni quality wherever you are."
+          },
+          {
+            "title": "Local Reservations",
+            "description": "Plan your visit with ease to secure the best table for your lunch or dinner."
+          },
+          {
+            "title": "Group Orders",
+            "description": "An event to celebrate? We prepare your group meals according to your needs."
+          }
+        ]
+      },
+      "highlights": {
+        "eyebrow": "Highlights",
+        "title": "Why Choose Us",
+        "items": [
+          {
+            "title": "Local Presence",
+            "description": "A restaurant ideally located at 88 Rue Salvador Allende in Nanterre."
+          },
+          {
+            "title": "Direct Contact",
+            "description": "Our team is at your disposal to facilitate your reservations and orders."
+          },
+          {
+            "title": "Guaranteed Quality",
+            "description": "Careful presentation and rigorously selected ingredients for your satisfaction."
+          }
+        ]
+      },
+      "gallery": {
+        "eyebrow": "Gallery",
+        "title": "Our Gallery",
+        "intro": "Discover through pictures the atmosphere and flavors of our establishment.",
+        "captions": [
+          "Our welcoming dining room",
+          "Freshly prepared dishes",
+          "Friendly atmosphere",
+          "Takeaway options"
+        ]
+      },
+      "reviews": {
+        "eyebrow": "Reputation",
+        "title": "Customer Reviews",
+        "summary": "Discover the feedback from our local clientele about their experience at oumuni."
+      },
+      "contact": {
+        "eyebrow": "Contact",
+        "title": "Contact Us",
+        "intro": "Have a question or a specific request? Feel free to reach out to us."
+      },
+      "form": {
+        "title": "Contact Form",
+        "intro": "Send us a message and we will get back to you as soon as possible."
+      },
+      "faq": {
+        "eyebrow": "FAQ",
+        "title": "Frequently Asked Questions",
+        "items": [
+          {
+            "question": "Where is the restaurant located?",
+            "answer": "We are located at 88 Rue Salvador Allende, 92000 Nanterre."
+          },
+          {
+            "question": "How can I contact you quickly?",
+            "answer": "You can visit us directly or use our online contact options for simple access."
+          },
+          {
+            "question": "Do you offer takeaway options?",
+            "answer": "Yes, our takeaway service allows you to enjoy our specialties at home."
+          },
+          {
+            "question": "Can we place a specific group order?",
+            "answer": "Yes, we handle group reservations and catering orders upon request."
+          }
+        ]
+      },
+      "footer": {
+        "tagline": "oumuni - Your trusted restaurant at 88 Rue Salvador Allende, 92000."
+      },
+      "ui": {
+        "navAbout": "About",
+        "navServices": "Services",
+        "navGallery": "Gallery",
+        "navReviews": "Reviews",
+        "navContact": "Contact",
+        "languageLabel": "Language",
+        "addressLabel": "Address",
+        "phoneLabel": "Phone",
+        "emailLabel": "Email",
+        "hoursLabel": "Hours",
+        "ratingLabel": "Rating",
+        "openMap": "Open map",
+        "whatsAppLabel": "WhatsApp",
+        "formNameLabel": "Name",
+        "formPhoneLabel": "Phone",
+        "formMessageLabel": "Message",
+        "formSubmitLabel": "Send on WhatsApp",
+        "formNamePlaceholder": "Your name",
+        "formPhonePlaceholder": "Your phone number",
+        "formMessagePlaceholder": "Hello, I would like more information about your services.",
+        "noHours": "Hours available on request",
+        "galleryBadge": "Photos",
+        "featureBadge": "Highlights",
+        "reviewBadge": "Trust",
+        "contactBadge": "Available",
+        "faqBadge": "FAQ",
+        "viewOnMaps": "View on Google Maps",
+        "viewReviews": "Read Google reviews",
+        "writeReview": "Leave a review",
+        "callNow": "Call now",
+        "sendOnWhatsapp": "Start on WhatsApp"
+      }
+    },
+    "ar": {
+      "metaTitle": "oumuni | Restaurant à Nanterre - 88 Rue Salvador Allende",
+      "metaDescription": "Découvrez le restaurant oumuni à Nanterre (92000). Profitez de notre service sur place, vente à emporter et réservations de groupe au 88 Rue Salvador Allende.",
+      "nav": {
+        "about": "من نحن",
+        "services": "الخدمات",
+        "gallery": "المعرض",
+        "reviews": "التقييم",
+        "contact": "تواصل"
+      },
+      "hero": {
+        "eyebrow": "مطعم في نانتير",
+        "title": "اكتشف عالم الطهي المميز في oumuni",
+        "subtitle": "مأكولات أصيلة في قلب الرمز البريدي 92000",
+        "description": "مرحباً بكم في oumuni، وجهتكم المفضلة لتناول الطعام في 88 شارع سالفادور أليندي. نستقبلكم في أجواء دافئة لنشارككم شغفنا بالمأكولات الرائعة.",
+        "primaryCta": "تواصل عبر واتساب",
+        "secondaryCta": "عرض الخدمات"
+      },
+      "about": {
+        "eyebrow": "من نحن",
+        "title": "حول oumuni",
+        "body": "يقدم مطعم oumuni في نانتير تجربة طهي عالية الجودة. يرحب بكم فريقنا في 88 شارع سالفادور أليندي بأسلوب مهني وتقديم راقٍ وخدمة متميزة لجعل كل وجبة لحظة ممتعة."
+      },
+      "services": {
+        "eyebrow": "الخدمات",
+        "title": "خدماتنا",
+        "intro": "لتلبية جميع رغباتكم، يقدم oumuni خيارات متعددة تناسب أوقاتكم.",
+        "items": [
+          {
+            "title": "خدمة في الصالة",
+            "description": "استمتع بلحظة من الاسترخاء والأجواء الدافئة داخل صالة المطعم لدينا."
+          },
+          {
+            "title": "وجبات جاهزة للمغادرة",
+            "description": "خذ أطباقك المفضلة معك واستمتع بجودة oumuni أينما كنت."
+          },
+          {
+            "title": "الحجوزات المحلية",
+            "description": "خطط لزيارتك بكل سهولة لتضمن الحصول على أفضل طاولة متوفرة."
+          },
+          {
+            "title": "طلبات المجموعات",
+            "description": "هل لديك مناسبة للاحتفال؟ نحن نجهز وجبات المجموعات حسب الطلب."
+          }
+        ]
+      },
+      "highlights": {
+        "eyebrow": "نقاط القوة",
+        "title": "لماذا تختارنا",
+        "items": [
+          {
+            "title": "تواجد محلي",
+            "description": "مطعم بموقع مثالي في 88 شارع سالفادور أليندي بمدينة نانتير."
+          },
+          {
+            "title": "اتصال مباشر",
+            "description": "فريقنا في خدمتكم لتسهيل عمليات الحجز والطلبات الخاصة بكم."
+          },
+          {
+            "title": "جودة مضمونة",
+            "description": "تقديم عناية فائقة ومكونات مختارة بدقة لضمان رضاكم التام."
+          }
+        ]
+      },
+      "gallery": {
+        "eyebrow": "المعرض",
+        "title": "معرض الصور",
+        "intro": "اكتشف بالصور الأجواء والنكهات المميزة داخل مطعمنا.",
+        "captions": [
+          "صالة العرض الترحيبية",
+          "أطباق طازجة ومحضرة بعناية",
+          "أجواء ودية ومريحة",
+          "خيارات الوجبات الجاهزة"
+        ]
+      },
+      "reviews": {
+        "eyebrow": "السمعة",
+        "title": "آراء العملاء",
+        "summary": "اكتشف تعليقات عملائنا المحليين حول تجربتهم الفريدة في مطعم oumuni."
+      },
+      "contact": {
+        "eyebrow": "تواصل",
+        "title": "اتصل بنا",
+        "intro": "هل لديك أي استفسار أو طلب خاص؟ لا تتردد في التواصل معنا مباشرة."
+      },
+      "form": {
+        "title": "نموذج الاتصال",
+        "intro": "أرسل لنا رسالة وسنقوم بالرد عليك في أقرب وقت ممكن."
+      },
+      "faq": {
+        "eyebrow": "الأسئلة الشائعة",
+        "title": "الأسئلة الشائعة",
+        "items": [
+          {
+            "question": "أين يقع المطعم بالتحديد؟",
+            "answer": "نحن نتواجد في 88 شارع سالفادور أليندي، 92000 نانتير."
+          },
+          {
+            "question": "كيف يمكنني التواصل معكم بسرعة؟",
+            "answer": "يمكنكم زيارتنا مباشرة أو استخدام نموذج الاتصال السريع المتاح على موقعنا."
+          },
+          {
+            "question": "هل تتوفر خدمة الوجبات الجاهزة؟",
+            "answer": "نعم، تتيح لكم خدمة البيع الجاهز الاستمتاع بأطباقنا المفضلة في أي مكان."
+          },
+          {
+            "question": "هل يمكن الحجز للمجموعات الكبيرة؟",
+            "answer": "بالتأكيد، نحن نستقبل طلبات وحجوزات المجموعات والمناسبات عند الطلب."
+          }
+        ]
+      },
+      "footer": {
+        "tagline": "oumuni - مطعمكم الموثوق في 88 شارع سالفادور أليندي، 92000."
+      },
+      "ui": {
+        "navAbout": "من نحن",
+        "navServices": "الخدمات",
+        "navGallery": "المعرض",
+        "navReviews": "التقييم",
+        "navContact": "تواصل",
+        "languageLabel": "اللغة",
+        "addressLabel": "العنوان",
+        "phoneLabel": "الهاتف",
+        "emailLabel": "البريد",
+        "hoursLabel": "الأوقات",
+        "ratingLabel": "التقييم",
+        "openMap": "فتح الخريطة",
+        "whatsAppLabel": "واتساب",
+        "formNameLabel": "الاسم",
+        "formPhoneLabel": "الهاتف",
+        "formMessageLabel": "الرسالة",
+        "formSubmitLabel": "إرسال عبر واتساب",
+        "formNamePlaceholder": "اسمك",
+        "formPhonePlaceholder": "رقم الهاتف",
+        "formMessagePlaceholder": "مرحباً، أريد معرفة المزيد عن خدماتكم.",
+        "noHours": "ساعات العمل متاحة عند الطلب",
+        "galleryBadge": "صور",
+        "featureBadge": "المزايا",
+        "reviewBadge": "ثقة",
+        "contactBadge": "متاح",
+        "faqBadge": "الأسئلة",
+        "viewOnMaps": "عرض على خرائط Google",
+        "viewReviews": "عرض تقييمات Google",
+        "writeReview": "إضافة تقييم",
+        "callNow": "اتصل الآن",
+        "sendOnWhatsapp": "ابدأ عبر واتساب"
+      }
+    }
+  }
+}
